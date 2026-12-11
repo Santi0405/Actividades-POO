@@ -95,3 +95,23 @@ En el siguiente archivo encontrarás el código completo de los 2 ejercicios pro
 
 * [Código Ejercicios](./SantiagoAlvarez_Actividad5POO.py)
 * [PDF Actividad 5](./SantiagoAlvarez_Actividad5POO.pdf)
+
+---
+
+# POO: Actividad 6: Individual
+
+Universidad Nacional De Colombia
+
+Actividad: Actividad 6: Individual - Valor 20%
+
+Estudiante: Santiago Alvarez Naranjo
+
+Docente: Walter Hugo Arboleda Mazo
+
+
+## Código ejercicios resueltos:
+
+En el siguiente archivo encontrarás el código completo de los 2 ejercicios propuestos:
+
+* [Código Ejercicios](./SantiagoAlvarez_Actividad6POO.py)
+* [PDF Actividad 6](./SantiagoAlvarez_Actividad6POO.pdf)
